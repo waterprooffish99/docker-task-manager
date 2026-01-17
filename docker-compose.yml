@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  task-manager-api:
+    image: task-manager-api
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+    restart: always
